@@ -1,0 +1,11 @@
+name = "LeanSeminar_F2026"
+version = "0.1.0"
+defaultTargets = ["LeanSeminar_F2026"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "master"
+
+[[lean_lib]]
+name = "LeanSeminar_F2026"
